@@ -1,6 +1,6 @@
 module nueces-backend
 
-go 1.24.1
+go 1.25.0
 
 require github.com/lib/pq v1.12.3
 
@@ -11,5 +11,5 @@ require (
 
 require (
 	golang.org/x/sys v0.18.0 // indirect
-	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
